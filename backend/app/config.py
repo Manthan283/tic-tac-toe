@@ -1,4 +1,3 @@
-# CoT: Centralized configuration using env vars (no secrets in repo)
 import os
 from pydantic import BaseSettings
 
